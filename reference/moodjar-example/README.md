@@ -86,7 +86,7 @@ Returns `{"status": "sunny"}`.
 
 ## Key Patterns (for AI assistants)
 
-1. **Gemini Client Setup** — See `main.py` for API key vs Vertex AI auto-detection
+1. **Gemini Client Setup** — See `main.py` for API key vs Gemini platform auto-detection
 2. **Structured JSON Output** — Uses `response_mime_type="application/json"` for reliable parsing
 3. **System Prompt Design** — See `prompts.py` for detailed, rule-based prompt engineering
 4. **Static File Serving** — FastAPI mounts the frontend directory at `/`
